@@ -1,20 +1,20 @@
 {
   "name": "codemetrics-cli",
   "version": "1.2.0",
-  "publisher": "kisstkondoros",
-  "author": "Tamas Kiss",
+  "description": "",
   "license": "MIT",
+  "author": "Tamas Kiss",
   "repository": {
     "type": "git",
     "url": "https://github.com/kisstkondoros/codemetrics-cli.git"
   },
-  "description": "",
-  "main": "./dist/index.cjs",
-  "module": "./dist/index.mjs",
-  "types": "./dist/index.d.cts",
+  "publisher": "kisstkondoros",
   "bin": {
     "codemetrics-cli": "./dist/codemetrics-cli.mjs"
   },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
   "scripts": {
     "build": "tsdown",
     "check": "oxlint --type-aware --type-check",
