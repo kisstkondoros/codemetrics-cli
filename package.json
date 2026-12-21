@@ -9,9 +9,15 @@
     "url": "https://github.com/kisstkondoros/codemetrics-cli.git"
   },
   "description": "",
-  "main": "src/index.ts",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "bin": {
+    "codemetrics-cli": "./dist/codemetrics-cli.mjs"
+  },
   "scripts": {
-    "build": "pika build"
+    "build": "tsdown",
+    "check": "tsc --noEmit"
   },
   "dependencies": {
     "commander": "^15.1.0",
