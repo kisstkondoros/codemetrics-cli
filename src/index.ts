@@ -1,11 +1,10 @@
 import path from "path";
-import { promisify } from "util";
 
 import { MetricsParser, MetricsConfiguration } from "tsmetrics-core";
-import { ScriptTarget } from "typescript";
-import glob from "glob";
-import findUp from 'find-up';
-import { program } from 'commander';
+import { ScriptTarget } from "typescript/ast";
+import { glob } from "glob";
+import { findUp } from "find-up";
+import { program } from "commander";
 
 export function run() {
     program
@@ -36,11 +35,10 @@ export function run() {
     const configFilePromise = config ? Promise.resolve(path.resolve(process.cwd(), config)) : findUp('codemetrics.config.js');
     const configPromise = configFilePromise.then(configFile => configFile ? require(configFile) : {});
     const result = new Map<string, number>();
-    const globPromisified = promisify(glob);
     return configPromise
         .then(config => ({ ...MetricsConfiguration, ...config }))
         .then(config => {
-            return globPromisified(pattern, {
+            return glob(pattern, {
                 cwd: process.cwd(),
                 absolute: true,
                 dot: false,
