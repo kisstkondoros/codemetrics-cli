@@ -26,8 +26,8 @@ export function run() {
         threshold: number;
         pattern: string;
         config: string;
-        lint: boolean;
-        deep: boolean;
+        lint?: boolean;
+        deep?: boolean;
     };
 
     threshold = threshold || 0;
