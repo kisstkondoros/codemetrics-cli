@@ -3,6 +3,7 @@ minimumReleaseAgeExclude:
   - minimatch@11.0.25 || 11.0.26
   - glob@15.0.14
   - '@isaacs/nonrecursive-glob-match@1.1.13'
+  - tsmetrics-core@1.5.0
 overrides:
   '@isaacs/nonrecursive-glob-match@>=1.0.1 <=1.1.10': ^1.1.11
   glob@>=9.2.0 <15.0.14: ^15.0.14

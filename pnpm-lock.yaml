@@ -23,8 +23,8 @@ importers:
         specifier: ^15.0.14
         version: 15.0.14
       tsmetrics-core:
-        specifier: link:../tsmetrics-core
-        version: link:../tsmetrics-core
+        specifier: 1.5.0
+        version: 1.5.0(typescript@7.1.2)
       typescript:
         specifier: 7.1.2
         version: 7.1.2
@@ -787,6 +787,11 @@ packages:
       unrun:
         optional: true
 
+  tsmetrics-core@1.5.0:
+    resolution: {integrity: sha512-JGKulfq3HvdN1EZb6AoQ0gqV1CM4kYSCiZS4TfVNlQ0qbELjQdZBC4rHu/X9DYAcR0o+YtN8pgYvHpi2MvS/dA==}
+    peerDependencies:
+      typescript: ^7.1.2
+
   typescript@7.1.2:
     resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
     engines: {node: '>=16.20.0'}
@@ -1285,6 +1290,10 @@ snapshots:
       - '@yuku-toolchain/wasm'
       - tsrs
       - vue-tsc
+
+  tsmetrics-core@1.5.0(typescript@7.1.2):
+    dependencies:
+      typescript: 7.1.2
 
   typescript@7.1.2:
     optionalDependencies:
