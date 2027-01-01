@@ -1,1 +1,9 @@
 minimumReleaseAge: 10080
+minimumReleaseAgeExclude:
+  - minimatch@11.0.25 || 11.0.26
+  - glob@15.0.14
+  - '@isaacs/nonrecursive-glob-match@1.1.13'
+overrides:
+  '@isaacs/nonrecursive-glob-match@>=1.0.1 <=1.1.10': ^1.1.11
+  glob@>=9.2.0 <15.0.14: ^15.0.14
+  minimatch@>=11.0.0 <11.0.25: ^11.0.25
